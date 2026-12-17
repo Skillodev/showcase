@@ -79,12 +79,12 @@ An AI training-data and annotation platform for Nigerian and African AI products
 
 ## Agensi skill packs
 
-**Status:** live on [Agensi.io](https://www.agensi.io).
+**Status:** live on [Agensi.io](https://agensi.io).
 
 SKILL.md packs that turn an AI coding agent into a YouTube production studio: research, script, voiceover, visuals, thumbnails and a review gate.
 
-- **Free pack:** [yt-studio-standalone](https://github.com/Skillodev/yt-studio-standalone) on GitHub. A full pack with a long video, two Shorts, two thumbnails and a review gate.
-- **Pro pack:** [Yt Studio Multi Channel Pro](https://www.agensi.io/skills/yt-studio-multi-channel-pro). Adds multi-voice selection and per-niche rulebooks.
+- **Free pack:** [yt-studio-standalone](https://github.com/Skillodev/yt-studio-standalone) on GitHub, also listed on Agensi as [Produce YouTube Pack, a $0/mo local AI studio](https://agensi.io/skills/produce-youtube-pack-0-mo-local-ai-studio). A full pack with a long video, two Shorts, two thumbnails and a review gate.
+- **Pro pack:** [Yt Studio Multi Channel Pro](https://agensi.io/skills/yt-studio-multi-channel-pro). Adds multi-voice selection and per-niche rulebooks.
 
 ---
 
